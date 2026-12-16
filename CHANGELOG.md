@@ -4,16 +4,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to the
 [Haskell Package Versioning Policy](https://pvp.haskell.org/).
 
-## [Unreleased]
+## [0.4.0.0] - 2026-12-16
 
 ### Added
 
-- `fileUploadFieldName` to `FileUploadParams`. When set, `uploadFile`
-  sends it as the `fieldname` parameter, which Frappe stores in
-  `File.attached_to_field` (e.g. `Just "image"` for an `Item.image`
-  attachment).
+- Remote method calls: `getMethodCall` / `postMethodCall` (and plain variants in `ERPNext.Client.Simple`).
+- File upload support: `uploadFile`, `FileUploadParams`, `defaultFileUploadParams`, and `fileUploadFieldName`.
+- `parentDocType` query helper.
+- `ERPNext.Client.Extra` module (URL helpers and ERPNext date/time conversion helpers).
 
 ## [0.3.0.0] - 2026-06-25
+
 ### Fixed
 
 - `getDocList`: When the list of requested fields was not exhaustive
