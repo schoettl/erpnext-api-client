@@ -4,6 +4,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to the
 [Haskell Package Versioning Policy](https://pvp.haskell.org/).
 
+## [Unreleased]
+
+### Added
+
+- `fileUploadFieldName` to `FileUploadParams`. When set, `uploadFile`
+  sends it as the `fieldname` parameter, which Frappe stores in
+  `File.attached_to_field` (e.g. `Just "image"` for an `Item.image`
+  attachment).
+
 ## [0.3.0.0] - 2026-06-25
 ### Fixed
 
