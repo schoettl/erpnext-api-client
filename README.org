@@ -24,8 +24,8 @@ CRUD operations on a given DocType are:
 - =GET= a document by name (=getDoc=)
 - =PUT= to update a document by name (=putDoc=)
 - =DELETE= a document by name (=deleteDoc=)
-
-Note: Remote method calls and file uploads are not yet supported.
+- [[https://docs.frappe.io/framework/user/en/api/rest#remote-method-calls][Remote method calls]]
+- [[https://docs.frappe.io/framework/user/en/api/rest#file-uploads][File Uploads]]
 
 In ERPNext, DocTypes can be extended and newly created by users. This is
 why this library does not come with any predefined types for DocTypes.
@@ -212,8 +212,7 @@ Then, inside this repository directory you can run:
 
 ** Remote Method Calls
 ERPNext's REST API also supports calling
-[[https://docs.frappe.io/framework/user/en/api/rest#remote-method-calls][remote
-methods]] directly.
+[[https://docs.frappe.io/framework/user/en/api/rest#remote-method-calls][remote methods]] directly.
 
 #+begin_src haskell
   getMethodCall  :: Manager -> Config -> MethodName -> Args -> IO (ApiResponse a)
@@ -287,7 +286,6 @@ proposals:
 ** Scope and Limits
 
 - Only [[https://docs.frappe.io/framework/user/en/api/rest#1-token-based-authentication][token-based authentication]] is supported.
-- [[https://docs.frappe.io/framework/user/en/api/rest#file-uploads][File Uploads]] are not yet supported.
 
 ** Data records for DocTypes
 
